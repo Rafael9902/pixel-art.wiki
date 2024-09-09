@@ -15,3 +15,6 @@ Hay diferentes tipos de sombra:
 
 ![image](https://github.com/user-attachments/assets/cbf076bd-6b89-4d38-811a-0133b292fb29)
 
+![image](https://github.com/user-attachments/assets/ace304c0-c113-483e-a48b-082e1b023139)
+
+
