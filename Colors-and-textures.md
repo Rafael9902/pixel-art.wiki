@@ -13,3 +13,12 @@ So 0 is red, 120 is green, 240 is blue and 360 is red again, is just a circle
 RGB is for digital art, CMYK(cyan, yellow, magenta and key(black)) is for printing because prints uses ink in cyan
 
 ![image](https://github.com/user-attachments/assets/4439dafe-0346-43cd-9b39-c5cfcaba1156)
+
+
+## Saturation
+Intensity of the color.
+The desaturation is possible adding color on the opposite side of color wheel, but if we add black or white, we don't  make desaturation, we make a new color.
+
+## Value
+Information how much black or white is on our colors.
+more black, darker color. More white, lighter color
